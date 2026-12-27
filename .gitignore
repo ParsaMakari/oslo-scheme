@@ -1,0 +1,21 @@
+# Compilateur généré par make
+/bin/
+
+# Exécutables générés par les tests
+/test/*_oslo
+/test/*_gambit
+/test/integration_*
+!/test/integration_*.scm
+
+# Fichiers temporaires de compilation
+/a.s
+/a.o
+
+# Résultats temporaires des tests TP3
+/test/resultats_tp3/
+/test/resultats_unit_tp3/
+
+# Résultats temporaires des tests TP4
+/test/resultats_unit_tp4/
+
+/test/resultats_tp4/
